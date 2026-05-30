@@ -1,0 +1,32 @@
+{
+  "experiment_id": "exp_checkout_v2",
+  "assignment_date": "2011-06-01",
+  "analysis_window_days": 90,
+  "random_seed": 42,
+  "overall_conversion_lift_relative": 0.08,
+  "lift_by_device": {
+    "Mobile": 0.15,
+    "Web": 0.02
+  },
+  "lift_by_segment": {
+    "New": 0.1,
+    "Returning": 0.08,
+    "High Value": 0.06,
+    "At Risk": 0.05
+  },
+  "lift_by_channel": {
+    "Organic": 0.08,
+    "Paid Search": 0.08,
+    "Paid Social": 0.09,
+    "Email": 0.07,
+    "Direct": 0.07
+  },
+  "revenue_per_user_lift_relative": 0.05,
+  "aov_lift_relative": 0.0,
+  "discount_lift_paid_social": 0.04,
+  "injected_issues": {
+    "duplicate_assignment_rows": 500,
+    "users_in_both_variants": 120,
+    "pre_assignment_events": 2000
+  }
+}
