@@ -1,6 +1,6 @@
 # Product Experimentation Analytics Framework
 
-A full-stack experimentation analytics project built to simulate how a real analytics team evaluates whether to launch a product change — from raw data ingestion through statistical testing, segment analysis, and business recommendation.
+A full-stack experimentation analytics project built to simulate how a real analytics team evaluates whether to launch a product change, from raw data ingestion through statistical testing, segment analysis, and business recommendation.
 
 ---
 
